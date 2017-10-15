@@ -10,7 +10,7 @@ These steps form the **build lifecycle**.
 
 Typically, to perform these activities, you would want to use a tool that provides:
 
-* A standard set of commands for performing these acivities.
+* A standard set of commands for performing the steps of the build lifecycle.
 * A standard layout for the project directory.
 * A declarative system for configuring the build lifecycle.
 
