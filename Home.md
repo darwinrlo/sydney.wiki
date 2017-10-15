@@ -6,9 +6,9 @@ If you are working on a software project, there are several things you'll want t
 * Run tests.
 * Produce an artifact that you can give to a user.
 
-This is called the **build lifecycle**.
+These steps form the **build lifecycle**.
 
-Typically, you would want to use a tool that 
+Typically, to perform these activities, you would want to use a tool that provides:
 
 * A standard set of commands for performing these acivities.
 * A standard layout for the project directory.
