@@ -31,6 +31,7 @@ These are several phases of Maven's build lifecycle.
 
 * `clean` -- delete artifacts produced during the build lifecycle.
 * `compile` -- compile source files into executable instructions.
+* `test` -- run the tests.
 * `package` -- produce artifacts you can give to other people.
 
 To produce an artifact you might run the command:
