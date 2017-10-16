@@ -52,3 +52,29 @@ Using the ```scope``` element, you can tell Maven that a library is only needed 
     ...
 </dependency>
 ```
+
+# 5. Properties in the POM file
+
+There is a section in the POM for properties, which are variables you can reference elsewhere in the POM. If the property's name is ```java.version```, you can reference it in the POM using ```${java.version}```.
+
+In the below example, a property named ```java.version``` is defined and set to the value 1.9. It is referenced twice in the configuration for the Maven Compiler Plugin.
+
+```xml
+<properties>
+    <java.version>1.9</java.version>
+</properties>
+
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>3.7.0</version>
+            <configuration>
+                <source>${java.version}</source>
+                <target>${java.version}</target>
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
+```
