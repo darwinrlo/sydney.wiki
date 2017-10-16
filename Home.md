@@ -98,3 +98,42 @@ Tests are grouped together by putting them in the same class, typically referred
 The test suite and its methods do not require public access. They are typically given package visibility.
 
 Test results are written to ```target/surefire-reports``` as both a text file and an XML file. The XML file can be transformed into an HTML file using a technology called XSLT.
+
+# 7. Static imports
+
+Consider a class, ```Foo```, which contains a static method, ```bar```.
+
+```java
+package lo.darwin;
+
+public class Foo {
+    public static void bar() {
+        System.out.println("Hello.");
+    }
+}
+
+```
+
+A static method is not invoked on any particular instance of the class it is part of. In this example, the class ```Foo``` is imported, and ```Foo.bar``` is called.
+
+```java
+import lo.darwin.Foo;
+
+public class Baz {
+    public static void main(String[] args) {
+        Foo.bar();
+    }
+}
+```
+
+Java gives you the ability to import static methods directly so you can call them without "qualifying" them with the class name. These are called **static imports**.
+
+```java
+import static lo.darwin.Foo.bar;
+
+public class Baz {
+    public static void main(String[] args) {
+        bar();
+    }
+}
+```
