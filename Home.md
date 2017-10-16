@@ -50,7 +50,7 @@ mvn clean compile test
 
 Some libraries are only needed to run tests. For example, you might use JUnit, which is a framework for writing and running unit tests, during testing, but you wouldn't include it in the final JAR that you would give to your users.
 
-Using the ```scope``` element, you can tell Maven that a library is only needed during testing, and it will not include it in the JAR.
+Using the ```scope``` element, you can tell Maven that a library is only needed during testing, and it will not include it in the final JAR.
 
 ```xml
 <dependency>
