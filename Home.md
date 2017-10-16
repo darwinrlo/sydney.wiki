@@ -1,4 +1,4 @@
-# Building a software project
+# 1. Building a software project
 
 If you are working on a software project, there are several things you'll want to do on a regular basis.
 
@@ -18,9 +18,23 @@ Having a standard set of commands and a standard directory layout makes it easie
 
 A tool that provides these features is called a **build tool.**
 
-# Notes
+# 2. Notes
 
 * Java source files are compiled to .class files, which contain bytecodes that can be executed by the Java Virtual Machine.
 * Unit tests are run using JUnit.
 * The artifact that you would give to someone else is typically a Java Archive, or JAR for short. JARs can be configured to be executable by the Java application launcher.
 * One of the build tools in the Java ecosystem is Apache Maven.
+
+# 3. Basic Maven usage
+
+These are several phases of Maven's build lifecycle.
+
+* `clean` -- delete artifacts produced during the build lifecycle.
+* `compile` -- compile source files into executable instructions.
+* `package` -- produce artifacts you can give to other people.
+
+To produce an artifact you might run the command:
+
+```bash
+mvn clean compile package
+```
