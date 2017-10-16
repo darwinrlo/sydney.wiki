@@ -47,9 +47,10 @@ Using the ```scope``` element, you can tell Maven that a library is only needed 
 
 ```xml
 <dependency>
-    ...
+    <groupId>org.junit.jupiter</groupId>
+    <artifactId>junit-jupiter-api</artifactId>
+    <version>${junit.jupiter.version}</version>
     <scope>test</scope>
-    ...
 </dependency>
 ```
 
