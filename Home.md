@@ -79,3 +79,15 @@ In the below example, a property named ```java.version``` is defined and set to 
     </plugins>
 </build>
 ```
+
+# 6. Tests
+
+In a Maven project, tests are placed in ```src/test```. This is where the Surefire plugin, which is responsible for running tests, looks for tests.
+
+A test takes the form of a method that is annotated using ```@Test```. The body of the method exercises functionality from the program and checks the result to see if they are as expected.
+
+Tests are grouped together by putting them in the same class, typically referred to as a test suite. The test suite should be put into the same package as the classes it is intended to test.
+
+The test suite and its methods do not require public access. They are typically given package visibility.
+
+Test results are written to ```target/surefire-reports``` as both a text file and an XML file. The XML file can be transformed into an HTML file using a technology called XSLT.
