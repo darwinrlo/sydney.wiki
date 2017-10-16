@@ -85,7 +85,7 @@ In the below example, a property named ```java.version``` is defined and set to 
 
 In a Maven project, tests are placed in ```src/test```. This is where the Surefire plugin, which is responsible for running tests, looks for tests.
 
-A test takes the form of a method that is annotated using ```@Test```. The body of the method exercises functionality from the program and checks the result to see if they are as expected.
+A test takes the form of a method that is annotated using ```@Test```. The body of the method exercises functionality from the program and checks the result to see if they are as expected. JUnit provides several static methods in the ```org.junit.jupiter.api.Assertions``` class that help with writing these checks, which it calls **assertions**.
 
 Tests are grouped together by putting them in the same class, typically referred to as a test suite. The test suite should be put into the same package as the classes it is intended to test.
 
