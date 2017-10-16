@@ -40,6 +40,12 @@ To produce an artifact you might run the command:
 mvn clean compile package
 ```
 
+During development, in which you might only want to know if the tests pass, you might run:
+
+```bash
+mvn clean compile test
+```
+
 # 4. Libraries needed for testing
 
 Some libraries are only needed to run tests. For example, you might use JUnit, which is a framework for writing and running unit tests, during testing, but you wouldn't include it in the final JAR that you would give to your users.
