@@ -18,7 +18,7 @@ Having a standard set of commands and a standard directory layout makes it easie
 
 A tool that provides these features is called a **build tool.**
 
-# 2. Notes
+# 2. The build lifecycle in the Java ecosystem
 
 * Java source files are compiled to .class files, which contain bytecodes that can be executed by the Java Virtual Machine.
 * Unit tests are run using JUnit.
